@@ -1,8 +1,8 @@
-###Code-Review Project Usage
+### Code-Review Project Usage
 
 The content below serves as preliminary guidelines for using the ***Code Review*** project on the GitHub repository of LORIS. Failure or refusal to follow these guidelines shall be regarded as cause for disciplinary actions. 
 
-####Definitions
+#### Definitions
 
  - **Needs Review:** This category serves as the main entry point of a PR into the CR Project. A PR under this category can be in one of the following states
    - PR has just been created and just entered the *Code Review Process*.
@@ -18,7 +18,7 @@ The content below serves as preliminary guidelines for using the ***Code Review*
  - ***Code Review Process*** designates the entire life cycle of a Pull Request from creation to merging/closing
  - ***Code Review*** or simply ***Review*** designates the action of commenting, approving or requesting changes on a PR solely based on reading the code changes involved. The *Code Review* is a subset of The *Code Review Process*.
 
-####Procedure and General Workflow
+#### Procedure and General Workflow
 
 ***N.B.** Three distinct entities will be mentioned below. It is the responsibility of the reader to be sure to understand the difference between them.*
  - *Author*: Creator of the Pull Request. 
@@ -44,7 +44,7 @@ The content below serves as preliminary guidelines for using the ***Code Review*
    - **Discussion needs resolution** if extensive discussion is required and issue can not move forward before a conclusion is reached.
  - The above steps are repeated until PR is safe to be moved into the **Needs Senior Developer Review** category at which point the senior staff has the responsibility of either demoting the PR into one of the previous categories or merging the PR which terminates the *Code Review Process*.
  
-####Acknowledged Ambiguities
+#### Acknowledged Ambiguities
  - **Label:"Needs Work"** and **Category:"Author Needs To Incorporate Changes"** are completely redundant and will be so only as long as the CR Project is in testing phase. Make sure to update both variables when need be during this period.
  - **Category:"Needs Review"** and **Category:"Needs Testing"** are not practically mutually exclusive. A PR can be tested while it is in **Needs Review** and can be reviewed while it is categorized as **Needs Testing**. Github *Labels* and *Review Status* should be used to determine the stage of the process at which a specific Pull request is currently. 
  
