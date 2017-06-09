@@ -51,5 +51,4 @@ The content below serves as preliminary guidelines for using the ***Code Review*
  - **Label:"Discussion Required"** and **Category:"Discussion needs resolution"** are completely redundant and will be so only as long as the CR Project is in testing phase. Make sure to update both variables when need be during this period.
  - **Category:"Needs Review"** and **Category:"Needs Testing"** are not practically mutually exclusive. A PR can be tested while it is in **Needs Review** and can be reviewed while it is categorised as **Needs Testing**. Github *Labels* and *Review Status* should be used to determine the stage of the process at which a specific Pull request is currently. 
 
-https://docs.google.com/drawings/d/1S6mK6_7G097_MT4mKX_NAXSdACZ_21ybAInyBizBjf8/edit
- 
+https://docs.google.com/drawings/d/1S6mK6_7G097_MT4mKX_NAXSdACZ_21ybAInyBizBjf8/edit?usp=sharing 
