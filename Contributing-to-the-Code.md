@@ -4,24 +4,48 @@
 
 As part of the **open source** community on _**GitHub**_, **_LORIS_** welcomes any contribution to the code issued by collaborators or any other member of the open source community. The following document is meant to aid in **understanding the process** of issuing pull requests to the **_LORIS_** codebase. Following the guidelines below helps streamline the review process and allows for safer and faster release cycles. 
 
-### Preferred Procedure
+### Procedure
 
 In order for a Pull Request to be processed as quickly as possible, it is crucial for each party involved to fulfill their responsibilities as follows.
 
- - The following responsibilities lie with the _**Developer issuing the Pull Request**_: 
+The tasks below lie with the _**Developer issuing the Pull Request**_:
+   1. Choosing the **correct branch** to issue the Pull Request. See _Choosing Branch and Milestone_ section below
+   1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
+   1. Adding any necessary **related PRs, tickets or context** documents.
+   1. Selecting the **milestone** that matches the branch and thus reflects the type of code changes.
+   1. Selecting **appropriate labels**. Labels are explained in details below.
+   1. When possible **selecting a reviewer**. The best reviewers are the module experts (often suggested automatically on GitHub).
 
- - The following responsibilities lie with the _**Senior Developer issuing the Pull Request**_:
+The tasks below lie with the _**Senior Developers and Repository Managers**_:
+   1. Confirm choice of **Branch**, **Milestone**, **Reviewers** and **Labels**.
+   1. Make **suggestions for testers** through comments. Different sections of codes can have different independent testers.
+   1. Assign the Pull Request to a **project** to reflect which **LORIS release** it will be in.
 
+## Choosing Branch and Milestone (_Developer_)
 
-### Clarifications
+Branch and Milestone selection will depend on the type of changes in the code: 
+ - **Bug Fixes**
+   - Branch: `bugfix`
+   - Milestone: _Bug Fix Release_
+   - Desc: Generally these changes do not require SQL scripts and are concise with the sole objective to correct on single problem in the code.
 
-When issuing a Pull Request to the Loris codebase, it is the responsibility of the developer to categorize the type of code changes being issue. _Bugfixes_, _minor features_, _major features_ and _non backwards-compatible changes_ are handled differently and should be flagged properly to streamline the review process.
+ - **Minor Changes** and **Small Features**
+   - Branch: `minor`
+   - Milestone: _Minor Release_
+   - Desc: Features affecting self-contained components such as modules. Additions to Libraries, API or modules that do not change and function signatures. 
 
+ - **Major Changes**, **Non Backwards-Compatible Changes** and **Large Features**
+   - Branch: `major`
+   - Milestone: _Major Release_
+   - Desc: Any change modifying a function signature in a library class. Features require extensive LORIS-wide testing. New complex systems and features spanning accross multiple modules and libraries. Deprecated functions clean-up.
+
+### Special cases
+ 
 When a Pull Request contains _**multiple types**_ of changes, it is suggested to divid the PR into multiple smaller ones when possible and issuing them separately; smaller pull requests are easier to review and tend to contain less of a risk of damage to the remainder of the code.
 
 In the event that a Pull Request can not be subdivided into smaller ones, it should be categorized in respect to the most important change it contains (i.e. a PR containing both bugfixes and minor feature would be considered as a minor feature request).
 
-## Choosing a milestone
+## Understanding Labels (_Developer_ and _Repository manager_)
 
-## Understanding Labels
+## Using Projects (_Repository manager_)
 
