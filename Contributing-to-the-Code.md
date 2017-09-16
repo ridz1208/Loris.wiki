@@ -48,7 +48,7 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
-_The following Labels and Flags are intended to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing or a PR. Every flag added should have an **associated** section in the main **description text** of the Pull Request justifying the requirement for the aforementioned flag._
+_The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
   - _Description_: ??????
