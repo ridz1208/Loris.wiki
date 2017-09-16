@@ -47,5 +47,44 @@ In the event that a Pull Request can not be subdivided into smaller ones, it sho
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
+- **Add to Release Notes**
+  - _Description_: 
+- **API**
+  - _Description_: 
+- **Blocked**
+  - _Description_: 
+- **Bug Fix**
+  - _Description_: 
+- **Caveat for Existing Projects**
+  - _Description_: 
+- **Cleanup**
+  - _Description_: 
+- **Critical to release**
+  - _Description_: 
+- **Discussion Required**
+  - _Description_: 
+- **Document for Release**
+  - _Description_: 
+- **Documentation**
+  - _Description_: 
+- **Feature**
+  - _Description_: 
+- **"Help! I don't understand Travis!"**
+  - _Description_: 
+- **Meta**
+  - _Description_: 
+- **Needs Rebase**
+  - _Description_: 
+- **Needs Work**
+  - _Description_: 
+- **Passed Manual Tests**
+  - _Description_: 
+- **SQL**
+  - _Description_: 
+- **Testing**
+  - _Description_: 
+- **UI**
+  - _Description_: 
+
 ## Using Projects (_Repository manager_)
 
