@@ -48,62 +48,66 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
+_The following Labels and Flags are intended to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing or a PR. Every flag added should have an **associated** section in the main **description text** of the Pull Request justifying the requirement for the aforementioned flag._
+
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
-  - _Description_: 
+  - _Description_: ??????
 
 ![](https://via.placeholder.com/15/800080/000000?text=+) **API**
-  - _Description_: 
+  - _Description_: PR introduces Modifications to the API code.
 
 ![](https://via.placeholder.com/15/000000/000000?text=+) **Blocked**
-  - _Description_: 
+  - _Description 1_: PR awaiting the merge, resolution or rejection of an other Pull Request.
+  - _Description 2_: PR flagged for potential rejection.
 
 ![](https://via.placeholder.com/15/f7c6c7/000000?text=+) **Bug Fix**
-  - _Description_: 
+  - _Description_: PR contains bug fixes (not mutually exclusive with the `Feature` label).
 
 ![](https://via.placeholder.com/15/d4c5f9/000000?text=+) **Caveat for Existing Projects**
-  - _Description_: 
+  - _Description_: PR contains changes that might impact the code or accepted practices of current active projects. Any non backwards-compatible change should have this flag. Any change to library function signatures should have this flag. 
 
 ![](https://via.placeholder.com/15/006b75/000000?text=+) **Cleanup**
-  - _Description_: 
+  - _Description_: PR consists of at least one clean-up operation (could be backwards-compatible or not).
 
 ![](https://via.placeholder.com/15/d93f0b/000000?text=+) **Critical to release**
-  - _Description_: 
+  - _Description_: PR is key for the release to which it has been assigned.
 
 ![](https://via.placeholder.com/15/ff99cc/000000?text=+) **Discussion Required**
-  - _Description_: 
+  - _Description_: PR awaiting the resolution of a discussion between all involved parties. Discussion should occur on the conversation page of the PR. If discussion is done offline, a short summary is expected to appear on the conversation page.
 
 ![](https://via.placeholder.com/15/F0FFFF/000000?text=+) **Document for Release**
-  - _Description_: 
+  - _Description_: ??????????????
 
 ![](https://via.placeholder.com/15/ffffcc/000000?text=+) **Documentation**
-  - _Description_: 
+  - _Description_: PR contains modifications to the code documentation including test plans and wikis.
 
 ![](https://via.placeholder.com/15/1d76db/000000?text=+) **Feature**
-  - _Description_: 
+  - _Description_: PR implements at least one new feature (not mutually exclusive with the `Bug Fix` label)
 
 ![](https://via.placeholder.com/15/66ccff/000000?text=+) **"Help! I don't understand Travis!"**
-  - _Description_: 
+  - _Description_: TRAVIS disagrees with PR for mysterious reasons.
 
 ![](https://via.placeholder.com/15/DDDDDD/000000?text=+) **Meta**
-  - _Description_: 
+  - _Description_: ???????
 
 ![](https://via.placeholder.com/15/ff5050/000000?text=+) **Needs Rebase**
-  - _Description_: 
+  - _Description 1_: PR issued to the correct branch but contains conflicts with the current state of the target branch. 
+  - _Description 2_: PR issued to the wrong branch. 
 
 ![](https://via.placeholder.com/15/eb6420/000000?text=+) **Needs Work**
-  - _Description_: 
+  - _Description_: PR awaiting additional changes by the author or contains issues that the author needs to fix.
 
 ![](https://via.placeholder.com/15/09570E/000000?text=+) **Passed Manual Tests**
-  - _Description_: 
+  - _Description_: PR has underwent proper testing by at least one peer.
 
 ![](https://via.placeholder.com/15/bfe5bf/000000?text=+) **SQL**
-  - _Description_: 
+  - _Description_: PR contains SQL modifications such as schema changes and new SQL scripts.
 
 ![](https://via.placeholder.com/15/5319e7/000000?text=+) **Testing**
-  - _Description_: 
+  - _Description_: ??????????
 
 ![](https://via.placeholder.com/15/064785/000000?text=+) **UI**
-  - _Description_: 
+  - _Description_: PR alters or improves the current User Interface.
 
 ## Using Projects (_Repository manager_)
 
