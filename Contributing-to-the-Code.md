@@ -13,7 +13,7 @@ The tasks below lie with the _**Developer issuing the Pull Request**_:
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
    1. Selecting the **milestone** that matches the branch and thus reflects the type of code changes.
-   1. Selecting **appropriate labels**. [[Labels|understanding-labels-developer-and-repository-manager]] are explained in detail below.
+   1. Selecting **appropriate labels**. [Labels](Contributing-to-the-Code#understanding-labels-developer-and-repository-manager) are explained in detail below.
    1. When possible **selecting a reviewer**. The best reviewers are the module experts (often suggested automatically on GitHub).
 
 The tasks below lie with the _**Senior Developers and Repository Managers**_:
