@@ -51,7 +51,7 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
 _The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
-  - _Description_: PR adds/changes something that should be documented in Release notes, as it is of note for Loris Roadmap or a significant technical change. In many cases this does not overlap with the New Feature or Caveat for existing projects tag.
+  - _Description_: PR change should be highlighted in Release notes, such as a key security fix or new practice enforced by the codebase, or other significant change.  (Not always but sometimes overlaps _Feature_ or _Caveat for existing projects_ tag.)
 
 ![](https://via.placeholder.com/15/800080/000000?text=+) **API**
   - _Description_: PR introduces Modifications to the API code.
@@ -88,7 +88,7 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
   - _Description_: TRAVIS disagrees with PR for mysterious reasons.
 
 ![](https://via.placeholder.com/15/DDDDDD/000000?text=+) **Meta**
-  - _Description_: ???????
+  - _Description_: PR does something that organizes, upgrades, or manages the functionality of the codebase. ([Examples](https://github.com/aces/Loris/pulls?utf8=%E2%9C%93&q=is%3Apr%20label%3AMeta%20))
 
 ![](https://via.placeholder.com/15/ff5050/000000?text=+) **Needs Rebase**
   - _Description 1_: PR issued to the correct branch but contains conflicts with the current state of the target branch. 
