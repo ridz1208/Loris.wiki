@@ -51,7 +51,7 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
 _The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
-  - _Description_: PR change should be highlighted in Release notes, such as a key security fix or new practice enforced by the codebase, or other significant change.  (Not always but sometimes overlaps _Feature_ or _Caveat for existing projects_ tag.)
+  - _Description_: PR change should be highlighted in Release notes, such as a key security fix, a new dependency, a new practice enforced by the codebase, or other significant change.  Not always but sometimes overlaps _Feature_ or _Caveat..._ tag.  ([Examples](https://github.com/aces/Loris/pulls?utf8=%E2%9C%93&q=is%3Apr%20-label%3AFeature%20label%3A%22Add%20to%20Release%20Notes%22%20-label%3A%22Caveat%20for%20Existing%20Projects%22%20))
 
 ![](https://via.placeholder.com/15/800080/000000?text=+) **API**
   - _Description_: PR introduces Modifications to the API code.
