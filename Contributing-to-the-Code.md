@@ -51,7 +51,7 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
 _The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
-  - _Description_: ??????
+  - _Description_: PR adds/changes something that should be documented in Release notes, as it is of note for Loris Roadmap or a significant technical change. In many cases this does not overlap with the New Feature or Caveat for existing projects tag.
 
 ![](https://via.placeholder.com/15/800080/000000?text=+) **API**
   - _Description_: PR introduces Modifications to the API code.
@@ -76,7 +76,7 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
   - _Description_: PR awaiting the resolution of a discussion between all involved parties. Discussion should occur on the conversation page of the PR. If discussion is done offline, a short summary is expected to appear on the conversation page.
 
 ![](https://via.placeholder.com/15/F0FFFF/000000?text=+) **Document for Release**
-  - _Description_: ??????????????
+  - _Description_: PR adds or changes a feature such that the wiki (or other documentation) must be updated.  e.g. new module needs a wiki page, change to install process, imaging pipeline execution changes.  
 
 ![](https://via.placeholder.com/15/ffffcc/000000?text=+) **Documentation**
   - _Description_: PR contains modifications to the code documentation including test plans and wikis.
@@ -98,13 +98,13 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
   - _Description_: PR awaiting additional changes by the author or contains issues that the author needs to fix.
 
 ![](https://via.placeholder.com/15/09570E/000000?text=+) **Passed Manual Tests**
-  - _Description_: PR has underwent proper testing by at least one peer.
+  - _Description_: PR has undergone proper testing by at least one peer.
 
 ![](https://via.placeholder.com/15/bfe5bf/000000?text=+) **SQL**
   - _Description_: PR contains SQL modifications such as schema changes and new SQL scripts.
 
 ![](https://via.placeholder.com/15/5319e7/000000?text=+) **Testing**
-  - _Description_: ??????????
+  - _Description_: PR contains test plan or automated test code (or config files for Travis)
 
 ![](https://via.placeholder.com/15/064785/000000?text=+) **UI**
   - _Description_: PR alters or improves the current User Interface.
