@@ -4,6 +4,17 @@
 
 As part of the **open source** community on _**GitHub**_, **_LORIS_** welcomes any contribution to the code issued by collaborators or any other member of the open source community. The following document is meant to aid in **understanding the process** of issuing pull requests to the **_LORIS_** codebase. Following the guidelines below helps streamline the review process and allows for safer and faster release cycles. 
 
+### Definitions
+
+_**GitHub**_ offers several systems for organising _Pull Requests_ and _Issues_. **_LORIS_** uses these systems as defined below.
+
+ - Reviewers
+ - Assignees
+ - Milestones
+ - Labels
+ - Projects
+ - Base Branches
+
 ### Procedure
 
 _In order for a Pull Request to be processed as quickly as possible, it is crucial for each party involved to fulfill their responsibilities as follows._
@@ -12,7 +23,7 @@ The tasks below lie with the _**Developer issuing the Pull Request**_:
    1. Choosing the **correct branch** to issue the Pull Request. See _Choosing Branch and Milestone_ section below
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
-   1. Selecting the **milestone** that matches the branch and thus reflects the type of code changes.
+   1. Selecting the **[Branch] label** that matches the branch and thus reflects the type of code changes.
    1. Selecting **appropriate labels**. [Labels](Contributing-to-the-Code#understanding-labels-developer-and-repository-manager) are explained in detail below.
    1. When possible **selecting a reviewer**. The best reviewers are the module experts (often suggested automatically on GitHub).
 
