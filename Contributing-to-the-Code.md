@@ -59,19 +59,27 @@ _Branch and label selection will depend on the type of changes in the code:_
 
 ### Considerations
 
- - _Label-branch Hack:_ 
-   - GitHub page: Pull Requests
+ - **Label-branch Hack:**
+   - GitHub page: _Pull Requests_
    - Problem: GitHub does not allow searching or filtering by base branch selected for a PR.
    - Temporary Solution: 3 additional labels created `[branch] bugfix`, `[branch] minor` and `[branch] major` use solely to reflect which branch the Pull Request is going to. Exactly one of these labels should be added on each PR.
    - Conditions for removal: GitHub adding filtering capabilities on repository branches.
 
- - Milestone-Project Hack:_
-   - GitHub page: Project View
-   - Problem: GitHub does not allow searching or filtering cards by Milstone.
+ - **Milestone-Project Hack:**
+   - GitHub page: _Project View_
+   - Problem: GitHub does not allow searching or filtering cards by Milestone.
    - Temporary Solution: Create one _Code Review_ project per anticipated release.
-   - Conditions for removal: GitHub adding filtering capabilities for cards by Milstone.
+   - Conditions for removal: GitHub adding filtering capabilities for cards by Milestone.
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
+
+_The following GitHub Labels are designed to be **mutually-exclusive**. The choice of Label should directly reflect the **base branch** the Pull request has been issued to. This label should be modified if base branch is changed under any circumstance._
+
+![](https://via.placeholder.com/15/cc9966/000000?text=+) **[branch] bugfix**
+
+![](https://via.placeholder.com/15/996633/000000?text=+) **[branch] minor**
+
+![](https://via.placeholder.com/15/4d3319/000000?text=+) **[branch] major**
 
 _The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
