@@ -32,7 +32,7 @@ The tasks below lie with the _**Senior Developers and Repository Managers**_:
    1. Make **suggestions for testers** through comments. Different sections of codes can have different independent testers.
    1. Assign the Pull Request to a **Milestone** to reflect which **LORIS release** it will be in.
 
-## Choosing Branch and [branch] label (_issuer_)
+## Choosing Branch and _[branch] label_
 
 _Branch and label selection will depend on the type of changes in the code:_
 
