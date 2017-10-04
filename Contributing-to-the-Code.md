@@ -8,47 +8,47 @@ As part of the **open source** community on _**GitHub**_, **_LORIS_** welcomes a
 
 _**GitHub**_ offers several systems for organising _Pull Requests_ and _Issues_. **_LORIS_** uses these systems as defined below.
 
- - Reviewers
- - Assignees
- - Milestones
- - Labels
- - Projects
- - Base Branches
+ - **_Reviewers:_** Members selected for code review of the Pull Request in question.
+ - **_Assignees:_** Members selected for manual testing of the Pull Request in question.
+ - **_Milestones:_** Target release version for the PR.
+ - **_Labels:_** Set of descriptors facilitating processing of a PR.
+ - **_Projects:_** Tool grouping Pull Requests by there stage in the code review project. See Code Review rules for more details.
+ - **_Base Branches:_** Descriptors of the nature of the pull request. _Bugfix_, _minor_ or _major_.
 
 ### Procedure
 
 _In order for a Pull Request to be processed as quickly as possible, it is crucial for each party involved to fulfill their responsibilities as follows._
 
 The tasks below lie with the _**Developer issuing the Pull Request**_:
-   1. Choosing the **correct branch** to issue the Pull Request. See _Choosing Branch and Milestone_ section below
+   1. Choosing the **correct branch** to issue the Pull Request. See _Choosing Branch and [branch] label_ section below
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
-   1. Selecting the **[Branch] label** that matches the branch and thus reflects the type of code changes.
+   1. Selecting the **[branch] label** that matches the branch and thus reflects the type of code changes.
    1. Selecting **appropriate labels**. [Labels](Contributing-to-the-Code#understanding-labels-developer-and-repository-manager) are explained in detail below.
    1. When possible **selecting a reviewer**. The best reviewers are the module experts (often suggested automatically on GitHub).
 
 The tasks below lie with the _**Senior Developers and Repository Managers**_:
-   1. Confirm choice of **Branch**, **Milestone**, **Reviewers** and **Labels**.
+   1. Confirm choice of **Branch**, **Reviewers** and **Labels**.
    1. Make **suggestions for testers** through comments. Different sections of codes can have different independent testers.
-   1. Assign the Pull Request to a **project** to reflect which **LORIS release** it will be in.
+   1. Assign the Pull Request to a **Milestone** to reflect which **LORIS release** it will be in.
 
-## Choosing Branch and Milestone (_Developer_)
+## Choosing Branch and [branch] label (_issuer_)
 
-_Branch and Milestone selection will depend on the type of changes in the code:_
+_Branch and label selection will depend on the type of changes in the code:_
 
  - **Bug Fixes**
    - Branch: `bugfix`
-   - Milestone: _Bug Fix Release_
+   - Label: _[branch] bugfix_
    - Content: Generally these changes do not require SQL scripts and are concise with the sole objective to correct on single problem in the code.
 
  - **Minor Changes** and **Small Features**
    - Branch: `minor`
-   - Milestone: _Minor Release_
+   - Label: _[branch] minor_
    - Content: Features affecting self-contained components such as modules. Additions to Libraries, API or modules that do not change and function signatures. 
 
  - **Major Changes**, **Non Backwards-Compatible Changes** and **Large Features**
    - Branch: `major`
-   - Milestone: _Major Release_
+   - Label: _[branch] major_
    - Content: Any change modifying a function signature in a library class. Features require extensive LORIS-wide testing. New complex systems and features spanning across multiple modules and libraries. Deprecated functions clean-up.
 
 ### Special cases
@@ -56,6 +56,20 @@ _Branch and Milestone selection will depend on the type of changes in the code:_
  - When a Pull Request contains **multiple types** of changes, it is suggested to divid the PR into multiple smaller ones when possible and issuing them separately; smaller pull requests are easier to review and tend to contain less of a risk of damage to the remainder of the code.
 
  - In the event that a Pull Request can not be subdivided into smaller ones, it should be categorized in respect to the **most impacting change** it contains (i.e. a PR containing both bug fixes and minor features would be considered as a minor feature request and would then be issued to the minor branch).
+
+### Considerations
+
+ - _Label-branch Hack:_ 
+   - GitHub page: Pull Requests
+   - Problem: GitHub does not allow searching or filtering by base branch selected for a PR.
+   - Temporary Solution: 3 additional labels created `[branch] bugfix`, `[branch] minor` and `[branch] major` use solely to reflect which branch the Pull Request is going to. Exactly one of these labels should be added on each PR.
+   - Conditions for removal: GitHub adding filtering capabilities on repository branches.
+
+ - Milestone-Project Hack:_
+   - GitHub page: Project View
+   - Problem: GitHub does not allow searching or filtering cards by Milstone.
+   - Temporary Solution: Create one _Code Review_ project per anticipated release.
+   - Conditions for removal: GitHub adding filtering capabilities for cards by Milstone.
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
@@ -119,6 +133,3 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
 
 ![](https://via.placeholder.com/15/064785/000000?text=+) **UI**
   - _Description_: PR alters or improves the current User Interface.
-
-## Using Projects (_Repository manager_)
-
