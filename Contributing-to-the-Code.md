@@ -20,7 +20,7 @@ _**GitHub**_ offers several systems for organising _Pull Requests_ and _Issues_.
 _In order for a Pull Request to be processed as quickly as possible, it is crucial for each party involved to fulfill their responsibilities as follows._
 
 The tasks below lie with the _**Developer issuing the Pull Request**_:
-   1. Choosing the **correct branch** to issue the Pull Request. See _Choosing Branch and [branch] label_ section below
+   1. Choosing the **correct branch** to issue the Pull Request. See [_Choosing Branch and [branch] label_](https://github.com/ridz1208/Loris/wiki/Contributing-to-the-Code#choosing-branch-and-branch-label) section below
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
    1. Selecting the **[branch] label** that matches the branch and thus reflects the type of code changes.
