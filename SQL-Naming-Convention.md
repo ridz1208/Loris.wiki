@@ -32,7 +32,13 @@ This document details the preferred naming convention to use for tables, fields 
 - Avoid ENUM fields. 
    - *They are evil !!*
 
-Constraints (under construction)
+### Constraints (under construction)
+
+*Casing:* **snake_case**
+
+*Singular:* **Recommended**
+
+*Conventions*:
 - Be explicit over implicit. ENGINE=InnoDB CHARSET=utf8 ; ON DELETE ... ON UPDATE ... for foreign key constraints.
 
 
